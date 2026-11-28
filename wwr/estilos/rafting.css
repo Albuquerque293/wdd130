@@ -247,3 +247,84 @@ footer p {
     justify-self: start;
     margin: 0;
 }
+
+.info-empresa {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+}
+
+.info-empresa iframe {
+    width: 100%;
+    height: 250px;
+    border: 0;
+    border-radius: 4px;
+}
+
+.equipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    text-align: center;
+}
+
+.equipe h2 {
+    grid-column: 1/-1;
+}
+
+.equipe img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+
+}
+
+.equipe figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.formulario-contato form {
+    display: grid;
+    gap: 12px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulario-contato textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+
+}
+
+fieldset {
+    padding: 6px;
+    border: 1px solid #ccc;
+    font-weight: bold;
+    border-radius: 6px;
+    display: grid;
+    gap: 8px;
+
+}
+
+.opcao-radio {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.formulario-contato button {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
